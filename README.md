@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Dai</h1>
+<h3 align="center">Full-stack Developer</h3>
 
-<!--
-**maixuandai-268/maixuandai-268** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Final-year IT student
+- 💻 Working with React, Next.js, NestJS
+- 🔥 Interested in 3D Web & System Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+- Frontend: React, Next.js, Tailwind
+- Backend: Node.js, NestJS
+- Database: MySQL
+
+---
+
+## 📌 Featured Projects
+- 🧥 3D Try-On Website
+- 🛒 E-commerce System
+- 🎮 Unity Web Game
+
+---
+
+## 📫 Contact
+- Email: maixuandai178@gmail.com
